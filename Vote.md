@@ -1,12 +1,16 @@
-
 <!DOCTYPE html>
 <html>
 <head>
+
 </head>
 
 
 <body>
 
+<a href="AfunniLemon/FakeNews.github.io">Home</a>
 
 
-<link rel="stylesheet" href="funniLemon/FakeNews.github.io">
+
+</body>
+</html>
+
