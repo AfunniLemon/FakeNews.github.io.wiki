@@ -54,5 +54,5 @@ Click here to Vote!
 
 <h2> Sources </h2>
 
-<a href="<a href="https://electronics.howstuffworks.com/10-reasons-to-choose-xbox-one-over-playstation-4.htm> 3 November 2022">Goliath Team "10 Reasons To Choose Xbox One Over PlayStation 4" 10 February 2016.</a>
+<a href="https://electronics.howstuffworks.com/10-reasons-to-choose-xbox-one-over-playstation-4.htm> 3 November 2022">Goliath Team "10 Reasons To Choose Xbox One Over PlayStation 4" 10 February 2016.</a>
 <p> my only source </p>
