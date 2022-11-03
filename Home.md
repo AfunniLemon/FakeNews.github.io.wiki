@@ -27,3 +27,33 @@ Click here to Vote!
 </p>
 
 <a href="https://www.youtube.com/watch?v=Q_XXl7dLiOc">Vote here!</a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h2> Sources </h2?
+
+<a href="https://electronics.howstuffworks.com/10-reasons-to-choose-xbox-one-over-playstation-4.htm">https://electronics.howstuffworks.com/10-reasons-to-choose-xbox-one-over-playstation-4.htm</a>
+
+<p> my only source </p>
