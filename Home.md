@@ -26,5 +26,4 @@ Xbox has had their fair share of criticism and compliments but only you can deci
 Click here to Vote!
 </p>
 
-<a href="https://youtu.be/Q_XXl7dLiOc
-">Vote here!</a>
+<a href="https://www.youtube.com/watch?v=Q_XXl7dLiOc">Vote here!</a>
