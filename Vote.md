@@ -1,1 +1,1 @@
-<link rel="stylesheet" href="/content/mystyle.css">
+<link rel="stylesheet" href="funniLemon/FakeNews.github.io">
